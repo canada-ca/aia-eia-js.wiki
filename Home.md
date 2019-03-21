@@ -21,6 +21,9 @@ Once a version is published, the expected end-user workflow is expected to be si
 
 ![End-user workflow](diagram-end-user.svg)Licence
 
+## Running the demo 
+[Instructions for running the demo can be found here](https://github.com/canada-ca/aia-eia-js/wiki/Running-the-Demo)
+
 ## Technologies
 
 Multiple technologies could be leveraged for the purpose of this project.
