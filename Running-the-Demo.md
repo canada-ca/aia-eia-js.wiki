@@ -21,13 +21,13 @@ Docker requires a 2 step approach to being run first you need to **build** the i
 To build the image run 
 
 ```
-docker build . -t aia-eia-js
+docker build . -t aia-eia-js:latest
 ```
 
 To run the image run
 
 ```
-docker run --rm -p 8080:8080 aia-eia-js
+docker run --rm -p 8080:80 aia-eia-js:latest
 ```
 
 Then navigate to http://localhost:8080
