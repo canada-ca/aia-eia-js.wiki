@@ -49,5 +49,3 @@ Les besoins de l'équipe chargée des consultations sur l'EAI sont différents :
 * Nécessité de pouvoir modifier la méthode de notation sans avoir à coder manuellement pour qu'ils puissent la mettre à jour en fonction des consultations.
 * Nécessité de pouvoir pousser les modifications effectuées après les consultations comme une nouvelle "version" à la fin de chaque semaine vers la version en "production" (utilisée par les utilisateurs finaux) afin qu'ils puissent recevoir un feedback en ligne.
 * Nécessité d'avoir une rétroaction sur le formulaire en ligne de l'utilisateur final afin que les commentaires puissent être saisis à des fins d'analyse plus poussée. (semblable à ce qu'offre le portail Open Government)
-
-Traduit avec www.DeepL.com/Translator
